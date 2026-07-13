@@ -147,6 +147,7 @@ Dashboard / API → presents the agent's decision, not raw output
 
 ---
 
+<<<<<<< HEAD
 
 ---
 
@@ -260,6 +261,8 @@ Production models are continuously monitored for:
 When significant drift is detected, Airflow automatically triggers the retraining pipeline, ensuring AutoMart AI remains accurate as customer behaviour changes over time.
 
 
+=======
+>>>>>>> 3ee7b97d819a8fcfed35db3de573531039c47dc8
 ##  Project Structure
 
 ```
