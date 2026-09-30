@@ -1,1 +1,12 @@
 /data
+/models
+.venv/
+__pycache__/
+*.pyc
+mlflow.db
+*.db
+.env
+models/*.pt
+models/*.pth
+models/*.pkl
+mlartifacts/
