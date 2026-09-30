@@ -10,3 +10,6 @@ plotly
 pandas
 torch
 mlxtend
+joblib
+torch
+mlflow
